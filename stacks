@@ -1,0 +1,23 @@
+stack=[]
+stack.append(1)
+stack.append(2)
+stack.append(3)
+stack.append(4)
+stack.append(5)
+print(stack)
+print(stack.pop())
+print(stack.pop())
+print(stack)
+top=stack[-1]
+print(top)
+size=len (stack)
+print(size)
+print(stack.pop)
+
+OUTPUT:
+[1, 2, 3, 4, 5]
+5
+4
+[1, 2, 3]
+3
+3
